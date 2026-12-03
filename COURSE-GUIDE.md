@@ -34,7 +34,7 @@ Imagine you have a spreadsheet of **100 or 1,000 people** (like students, custom
 Even before spending a single cent of GPU credits, we completed all of the foundational setup:
 
 ### A. Accounts & Free Credits
-* **Course Portal (`courses.datatalks.club`):** Signed in with `experimentvvrs@gmail.com` and applied for the **Production AI Agents for Generative Media** cohort *(Status: Under daily review)*.
+* **Course Portal (`courses.datatalks.club`):** Signed in with `xxxxx@gmail.com` and applied for the **Production AI Agents for Generative Media** cohort *(Status: Under daily review)*.
 * **Nebius AI Cloud Credits:** Applied to the **Nebius AI Builder Program** for **\$25 in free cloud GPU credits** *(Status: Under review, up to 2 business days)*. We intentionally **skipped adding a credit card** so Nebius wouldn't charge a \$25 deposit.
 
 ### B. Local Computer Setup (macOS)
